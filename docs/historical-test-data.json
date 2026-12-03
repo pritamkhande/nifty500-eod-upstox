@@ -33,13 +33,13 @@
     "link": "stocks/AADHARHFC/index.html"
   },
   {
-    "total_trades": 42,
-    "winrate": 64.29,
-    "avg_r": 0.6571,
-    "profit_factor": 4.92,
+    "total_trades": 43,
+    "winrate": 62.79,
+    "avg_r": 0.6364,
+    "profit_factor": 4.76,
     "max_dd": -169.46,
-    "last_1_year_winrate": 50.0,
-    "last_3_year_winrate": 57.14,
+    "last_1_year_winrate": 33.33,
+    "last_3_year_winrate": 50.0,
     "symbol": "AARTIIND",
     "link": "stocks/AARTIIND/index.html"
   },
@@ -220,13 +220,13 @@
     "link": "stocks/ADANIPOWER/index.html"
   },
   {
-    "total_trades": 39,
-    "winrate": 69.23,
-    "avg_r": 0.668,
-    "profit_factor": 5.83,
+    "total_trades": 40,
+    "winrate": 70.0,
+    "avg_r": 0.6545,
+    "profit_factor": 5.86,
     "max_dd": -167.59,
-    "last_1_year_winrate": 0.0,
-    "last_3_year_winrate": 57.14,
+    "last_1_year_winrate": 50.0,
+    "last_3_year_winrate": 62.5,
     "symbol": "AEGISLOG",
     "link": "stocks/AEGISLOG/index.html"
   },
@@ -302,7 +302,7 @@
     "avg_r": 0.2046,
     "profit_factor": 1.71,
     "max_dd": -420.52,
-    "last_1_year_winrate": 50.0,
+    "last_1_year_winrate": 0.0,
     "last_3_year_winrate": 40.0,
     "symbol": "AJANTPHARM",
     "link": "stocks/AJANTPHARM/index.html"
@@ -341,13 +341,13 @@
     "link": "stocks/ALKEM/index.html"
   },
   {
-    "total_trades": 47,
-    "winrate": 55.32,
-    "avg_r": 0.5326,
+    "total_trades": 48,
+    "winrate": 56.25,
+    "avg_r": 0.5216,
     "profit_factor": 3.16,
     "max_dd": -292.64,
-    "last_1_year_winrate": 0.0,
-    "last_3_year_winrate": 42.86,
+    "last_1_year_winrate": 25.0,
+    "last_3_year_winrate": 50.0,
     "symbol": "ALKYLAMINE",
     "link": "stocks/ALKYLAMINE/index.html"
   },
@@ -533,7 +533,7 @@
     "avg_r": 0.8396,
     "profit_factor": 5.84,
     "max_dd": -130.4,
-    "last_1_year_winrate": 50.0,
+    "last_1_year_winrate": 0.0,
     "last_3_year_winrate": 80.0,
     "symbol": "ASTERDM",
     "link": "stocks/ASTERDM/index.html"
@@ -550,13 +550,13 @@
     "link": "stocks/ASTRAL/index.html"
   },
   {
-    "total_trades": 57,
-    "winrate": 56.14,
-    "avg_r": 0.809,
-    "profit_factor": 4.55,
+    "total_trades": 56,
+    "winrate": 57.14,
+    "avg_r": 0.8303,
+    "profit_factor": 4.69,
     "max_dd": -302.5,
-    "last_1_year_winrate": 50.0,
-    "last_3_year_winrate": 16.67,
+    "last_1_year_winrate": 100.0,
+    "last_3_year_winrate": 20.0,
     "symbol": "ASTRAZEN",
     "link": "stocks/ASTRAZEN/index.html"
   },
@@ -731,7 +731,7 @@
     "avg_r": 0.5371,
     "profit_factor": 3.74,
     "max_dd": -502.97,
-    "last_1_year_winrate": 14.29,
+    "last_1_year_winrate": 16.67,
     "last_3_year_winrate": 42.11,
     "symbol": "BANKBARODA",
     "link": "stocks/BANKBARODA/index.html"
@@ -2332,13 +2332,13 @@
     "link": "stocks/HINDZINC/index.html"
   },
   {
-    "total_trades": 14,
-    "winrate": 35.71,
-    "avg_r": 0.1936,
-    "profit_factor": 1.53,
-    "max_dd": -358.94,
-    "last_1_year_winrate": 33.33,
-    "last_3_year_winrate": 14.29,
+    "total_trades": 15,
+    "winrate": 33.33,
+    "avg_r": 0.1267,
+    "profit_factor": 1.32,
+    "max_dd": -439.88,
+    "last_1_year_winrate": 25.0,
+    "last_3_year_winrate": 12.5,
     "symbol": "HOMEFIRST",
     "link": "stocks/HOMEFIRST/index.html"
   },
@@ -3487,13 +3487,13 @@
     "link": "stocks/MCX/index.html"
   },
   {
-    "total_trades": 10,
-    "winrate": 70.0,
-    "avg_r": 7.2384,
-    "profit_factor": 31.38,
+    "total_trades": 11,
+    "winrate": 72.73,
+    "avg_r": 6.6785,
+    "profit_factor": 31.84,
     "max_dd": -171.77,
-    "last_1_year_winrate": 50.0,
-    "last_3_year_winrate": 83.33,
+    "last_1_year_winrate": 66.67,
+    "last_3_year_winrate": 85.71,
     "symbol": "MEDANTA",
     "link": "stocks/MEDANTA/index.html"
   },
@@ -4130,7 +4130,7 @@
     "avg_r": 0.5361,
     "profit_factor": 4.1,
     "max_dd": -346.8,
-    "last_1_year_winrate": 33.33,
+    "last_1_year_winrate": 50.0,
     "last_3_year_winrate": 62.5,
     "symbol": "PIDILITIND",
     "link": "stocks/PIDILITIND/index.html"
@@ -4609,13 +4609,13 @@
     "link": "stocks/SCHAEFFLER/index.html"
   },
   {
-    "total_trades": 60,
-    "winrate": 55.0,
-    "avg_r": 0.3285,
-    "profit_factor": 2.53,
+    "total_trades": 59,
+    "winrate": 55.93,
+    "avg_r": 0.351,
+    "profit_factor": 2.75,
     "max_dd": -288.13,
-    "last_1_year_winrate": 33.33,
-    "last_3_year_winrate": 37.5,
+    "last_1_year_winrate": 50.0,
+    "last_3_year_winrate": 42.86,
     "symbol": "SCHNEIDER",
     "link": "stocks/SCHNEIDER/index.html"
   },
@@ -4719,13 +4719,13 @@
     "link": "stocks/SOBHA/index.html"
   },
   {
-    "total_trades": 45,
-    "winrate": 53.33,
-    "avg_r": 0.8567,
-    "profit_factor": 5.09,
+    "total_trades": 46,
+    "winrate": 52.17,
+    "avg_r": 0.8233,
+    "profit_factor": 4.74,
     "max_dd": -223.74,
-    "last_1_year_winrate": 100.0,
-    "last_3_year_winrate": 66.67,
+    "last_1_year_winrate": 66.67,
+    "last_3_year_winrate": 57.14,
     "symbol": "SOLARINDS",
     "link": "stocks/SOLARINDS/index.html"
   },
@@ -4906,13 +4906,13 @@
     "link": "stocks/TARIL/index.html"
   },
   {
-    "total_trades": 72,
-    "winrate": 65.28,
-    "avg_r": 1.0267,
-    "profit_factor": 7.18,
+    "total_trades": 71,
+    "winrate": 66.2,
+    "avg_r": 1.0506,
+    "profit_factor": 7.61,
     "max_dd": -218.12,
-    "last_1_year_winrate": 66.67,
-    "last_3_year_winrate": 33.33,
+    "last_1_year_winrate": 100.0,
+    "last_3_year_winrate": 37.5,
     "symbol": "TATACHEM",
     "link": "stocks/TATACHEM/index.html"
   },
@@ -5423,13 +5423,13 @@
     "link": "stocks/WELCORP/index.html"
   },
   {
-    "total_trades": 46,
-    "winrate": 65.22,
-    "avg_r": 0.5813,
-    "profit_factor": 5.31,
+    "total_trades": 47,
+    "winrate": 65.96,
+    "avg_r": 0.5799,
+    "profit_factor": 5.4,
     "max_dd": -369.6,
     "last_1_year_winrate": 100.0,
-    "last_3_year_winrate": 90.0,
+    "last_3_year_winrate": 90.91,
     "symbol": "WELSPUNLIV",
     "link": "stocks/WELSPUNLIV/index.html"
   },
