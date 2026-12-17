@@ -286,13 +286,13 @@
     "link": "stocks/AIAENG/index.html"
   },
   {
-    "total_trades": 6,
-    "winrate": 83.33,
-    "avg_r": 0.6296,
-    "profit_factor": 7.49,
+    "total_trades": 7,
+    "winrate": 85.71,
+    "avg_r": 0.6908,
+    "profit_factor": 9.3,
     "max_dd": 0.0,
     "last_1_year_winrate": 100.0,
-    "last_3_year_winrate": 83.33,
+    "last_3_year_winrate": 85.71,
     "symbol": "AIIL",
     "link": "stocks/AIIL/index.html"
   },
@@ -440,13 +440,13 @@
     "link": "stocks/APLAPOLLO/index.html"
   },
   {
-    "total_trades": 41,
-    "winrate": 60.98,
-    "avg_r": 0.7177,
-    "profit_factor": 4.35,
+    "total_trades": 42,
+    "winrate": 59.52,
+    "avg_r": 0.6826,
+    "profit_factor": 4.0,
     "max_dd": -318.98,
-    "last_1_year_winrate": 66.67,
-    "last_3_year_winrate": 60.0,
+    "last_1_year_winrate": 50.0,
+    "last_3_year_winrate": 54.55,
     "symbol": "APLLTD",
     "link": "stocks/APLLTD/index.html"
   },
@@ -462,13 +462,13 @@
     "link": "stocks/APOLLOHOSP/index.html"
   },
   {
-    "total_trades": 72,
-    "winrate": 65.28,
-    "avg_r": 0.7504,
-    "profit_factor": 5.59,
+    "total_trades": 71,
+    "winrate": 66.2,
+    "avg_r": 0.7706,
+    "profit_factor": 5.93,
     "max_dd": -151.91,
-    "last_1_year_winrate": 50.0,
-    "last_3_year_winrate": 70.0,
+    "last_1_year_winrate": 66.67,
+    "last_3_year_winrate": 77.78,
     "symbol": "APOLLOTYRE",
     "link": "stocks/APOLLOTYRE/index.html"
   },
@@ -1265,13 +1265,13 @@
     "link": "stocks/CIPLA/index.html"
   },
   {
-    "total_trades": 11,
-    "winrate": 54.55,
-    "avg_r": 0.0741,
-    "profit_factor": 1.24,
-    "max_dd": -168.74,
+    "total_trades": 10,
+    "winrate": 60.0,
+    "avg_r": 0.1069,
+    "profit_factor": 1.35,
+    "max_dd": -165.34,
     "last_1_year_winrate": 0.0,
-    "last_3_year_winrate": 50.0,
+    "last_3_year_winrate": 60.0,
     "symbol": "CLEAN",
     "link": "stocks/CLEAN/index.html"
   },
@@ -1320,13 +1320,13 @@
     "link": "stocks/COHANCE/index.html"
   },
   {
-    "total_trades": 67,
-    "winrate": 56.72,
-    "avg_r": 0.5785,
-    "profit_factor": 3.96,
+    "total_trades": 68,
+    "winrate": 55.88,
+    "avg_r": 0.5563,
+    "profit_factor": 3.7,
     "max_dd": -291.52,
-    "last_1_year_winrate": 100.0,
-    "last_3_year_winrate": 66.67,
+    "last_1_year_winrate": 66.67,
+    "last_3_year_winrate": 57.14,
     "symbol": "COLPAL",
     "link": "stocks/COLPAL/index.html"
   },
@@ -1826,10 +1826,10 @@
     "link": "stocks/FIRSTCRY/index.html"
   },
   {
-    "total_trades": 11,
-    "winrate": 81.82,
-    "avg_r": 0.8656,
-    "profit_factor": 8.29,
+    "total_trades": 10,
+    "winrate": 80.0,
+    "avg_r": 0.6982,
+    "profit_factor": 6.34,
     "max_dd": -100.0,
     "last_1_year_winrate": 100.0,
     "last_3_year_winrate": 100.0,
@@ -1974,7 +1974,7 @@
     "avg_r": 0.408,
     "profit_factor": 3.27,
     "max_dd": -155.78,
-    "last_1_year_winrate": 33.33,
+    "last_1_year_winrate": 20.0,
     "last_3_year_winrate": 21.43,
     "symbol": "GMRAIRPORT",
     "link": "stocks/GMRAIRPORT/index.html"
@@ -2002,13 +2002,13 @@
     "link": "stocks/GODIGIT/index.html"
   },
   {
-    "total_trades": 22,
-    "winrate": 63.64,
-    "avg_r": 0.4508,
-    "profit_factor": 3.45,
+    "total_trades": 21,
+    "winrate": 66.67,
+    "avg_r": 0.493,
+    "profit_factor": 3.86,
     "max_dd": -222.0,
-    "last_1_year_winrate": 66.67,
-    "last_3_year_winrate": 37.5,
+    "last_1_year_winrate": 100.0,
+    "last_3_year_winrate": 42.86,
     "symbol": "GODREJAGRO",
     "link": "stocks/GODREJAGRO/index.html"
   },
@@ -2502,7 +2502,7 @@
     "avg_r": 0.4011,
     "profit_factor": 2.98,
     "max_dd": -235.06,
-    "last_1_year_winrate": 16.67,
+    "last_1_year_winrate": 20.0,
     "last_3_year_winrate": 28.57,
     "symbol": "IGL",
     "link": "stocks/IGL/index.html"
@@ -4185,7 +4185,7 @@
     "avg_r": 1.5247,
     "profit_factor": 9.54,
     "max_dd": -100.0,
-    "last_1_year_winrate": 50.0,
+    "last_1_year_winrate": 66.67,
     "last_3_year_winrate": 71.43,
     "symbol": "POLYCAB",
     "link": "stocks/POLYCAB/index.html"
@@ -4356,13 +4356,13 @@
     "link": "stocks/RBLBANK/index.html"
   },
   {
-    "total_trades": 99,
-    "winrate": 62.63,
-    "avg_r": 0.6303,
-    "profit_factor": 4.27,
+    "total_trades": 100,
+    "winrate": 63.0,
+    "avg_r": 0.6282,
+    "profit_factor": 4.29,
     "max_dd": -399.28,
-    "last_1_year_winrate": 60.0,
-    "last_3_year_winrate": 76.92,
+    "last_1_year_winrate": 66.67,
+    "last_3_year_winrate": 78.57,
     "symbol": "RCF",
     "link": "stocks/RCF/index.html"
   },
@@ -4680,7 +4680,7 @@
     "avg_r": -0.0102,
     "profit_factor": 0.97,
     "max_dd": -175.73,
-    "last_1_year_winrate": 66.67,
+    "last_1_year_winrate": 100.0,
     "last_3_year_winrate": 50.0,
     "symbol": "SIGNATURE",
     "link": "stocks/SIGNATURE/index.html"
@@ -5148,13 +5148,13 @@
     "link": "stocks/TORNTPOWER/index.html"
   },
   {
-    "total_trades": 63,
-    "winrate": 63.49,
-    "avg_r": 0.6023,
-    "profit_factor": 4.08,
+    "total_trades": 64,
+    "winrate": 64.06,
+    "avg_r": 0.5948,
+    "profit_factor": 4.09,
     "max_dd": -184.75,
-    "last_1_year_winrate": 0.0,
-    "last_3_year_winrate": 50.0,
+    "last_1_year_winrate": 50.0,
+    "last_3_year_winrate": 55.56,
     "symbol": "TRENT",
     "link": "stocks/TRENT/index.html"
   },
@@ -5203,13 +5203,13 @@
     "link": "stocks/TTML/index.html"
   },
   {
-    "total_trades": 64,
-    "winrate": 60.94,
-    "avg_r": 1.1149,
-    "profit_factor": 6.69,
+    "total_trades": 65,
+    "winrate": 61.54,
+    "avg_r": 1.1073,
+    "profit_factor": 6.74,
     "max_dd": -283.25,
     "last_1_year_winrate": 100.0,
-    "last_3_year_winrate": 57.14,
+    "last_3_year_winrate": 62.5,
     "symbol": "TVSMOTOR",
     "link": "stocks/TVSMOTOR/index.html"
   },
@@ -5247,13 +5247,13 @@
     "link": "stocks/ULTRACEMCO/index.html"
   },
   {
-    "total_trades": 91,
-    "winrate": 70.33,
-    "avg_r": 0.7273,
-    "profit_factor": 7.32,
+    "total_trades": 92,
+    "winrate": 70.65,
+    "avg_r": 0.7584,
+    "profit_factor": 7.66,
     "max_dd": -225.65,
-    "last_1_year_winrate": 50.0,
-    "last_3_year_winrate": 76.92,
+    "last_1_year_winrate": 66.67,
+    "last_3_year_winrate": 78.57,
     "symbol": "UNIONBANK",
     "link": "stocks/UNIONBANK/index.html"
   },
