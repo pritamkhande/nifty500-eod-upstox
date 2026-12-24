@@ -143,13 +143,13 @@
     "link": "stocks/ACC/index.html"
   },
   {
-    "total_trades": 65,
-    "winrate": 56.92,
-    "avg_r": 0.7885,
-    "profit_factor": 4.57,
+    "total_trades": 66,
+    "winrate": 57.58,
+    "avg_r": 0.7867,
+    "profit_factor": 4.62,
     "max_dd": -272.15,
-    "last_1_year_winrate": 0.0,
-    "last_3_year_winrate": 28.57,
+    "last_1_year_winrate": 50.0,
+    "last_3_year_winrate": 37.5,
     "symbol": "ACE",
     "link": "stocks/ACE/index.html"
   },
@@ -1925,13 +1925,13 @@
     "link": "stocks/GILLETTE/index.html"
   },
   {
-    "total_trades": 11,
-    "winrate": 54.55,
-    "avg_r": 1.6198,
-    "profit_factor": 15.98,
+    "total_trades": 12,
+    "winrate": 50.0,
+    "avg_r": 1.471,
+    "profit_factor": 14.02,
     "max_dd": -90.78,
-    "last_1_year_winrate": 100.0,
-    "last_3_year_winrate": 60.0,
+    "last_1_year_winrate": 50.0,
+    "last_3_year_winrate": 50.0,
     "symbol": "GLAND",
     "link": "stocks/GLAND/index.html"
   },
@@ -2607,13 +2607,13 @@
     "link": "stocks/INDUSINDBK/index.html"
   },
   {
-    "total_trades": 36,
-    "winrate": 75.0,
-    "avg_r": 0.9766,
-    "profit_factor": 12.11,
-    "max_dd": -84.26,
-    "last_1_year_winrate": 50.0,
-    "last_3_year_winrate": 71.43,
+    "total_trades": 37,
+    "winrate": 72.97,
+    "avg_r": 0.9314,
+    "profit_factor": 9.93,
+    "max_dd": -105.24,
+    "last_1_year_winrate": 33.33,
+    "last_3_year_winrate": 62.5,
     "symbol": "INDUSTOWER",
     "link": "stocks/INDUSTOWER/index.html"
   },
@@ -2772,13 +2772,13 @@
     "link": "stocks/ITC/index.html"
   },
   {
-    "total_trades": 79,
-    "winrate": 59.49,
-    "avg_r": 0.6483,
-    "profit_factor": 4.88,
+    "total_trades": 80,
+    "winrate": 58.75,
+    "avg_r": 0.6386,
+    "profit_factor": 4.83,
     "max_dd": -174.09,
-    "last_1_year_winrate": 100.0,
-    "last_3_year_winrate": 100.0,
+    "last_1_year_winrate": 66.67,
+    "last_3_year_winrate": 88.89,
     "symbol": "ITI",
     "link": "stocks/ITI/index.html"
   },
@@ -2788,7 +2788,7 @@
     "avg_r": 0.5036,
     "profit_factor": 3.18,
     "max_dd": -743.39,
-    "last_1_year_winrate": 80.0,
+    "last_1_year_winrate": 100.0,
     "last_3_year_winrate": 64.29,
     "symbol": "J&KBANK",
     "link": "stocks/J&KBANK/index.html"
@@ -3008,7 +3008,7 @@
     "avg_r": 0.7645,
     "profit_factor": 3.73,
     "max_dd": -194.55,
-    "last_1_year_winrate": 75.0,
+    "last_1_year_winrate": 66.67,
     "last_3_year_winrate": 50.0,
     "symbol": "KAJARIACER",
     "link": "stocks/KAJARIACER/index.html"
@@ -3047,13 +3047,13 @@
     "link": "stocks/KAYNES/index.html"
   },
   {
-    "total_trades": 60,
-    "winrate": 51.67,
-    "avg_r": 0.9234,
-    "profit_factor": 5.47,
+    "total_trades": 59,
+    "winrate": 50.85,
+    "avg_r": 0.9116,
+    "profit_factor": 5.34,
     "max_dd": -305.71,
-    "last_1_year_winrate": 50.0,
-    "last_3_year_winrate": 55.56,
+    "last_1_year_winrate": 33.33,
+    "last_3_year_winrate": 50.0,
     "symbol": "KEC",
     "link": "stocks/KEC/index.html"
   },
@@ -3201,13 +3201,13 @@
     "link": "stocks/LAURUSLABS/index.html"
   },
   {
-    "total_trades": 37,
-    "winrate": 64.86,
-    "avg_r": 0.531,
-    "profit_factor": 4.58,
+    "total_trades": 38,
+    "winrate": 63.16,
+    "avg_r": 0.5164,
+    "profit_factor": 4.56,
     "max_dd": -161.81,
-    "last_1_year_winrate": 60.0,
-    "last_3_year_winrate": 73.33,
+    "last_1_year_winrate": 50.0,
+    "last_3_year_winrate": 68.75,
     "symbol": "LEMONTREE",
     "link": "stocks/LEMONTREE/index.html"
   },
@@ -3536,7 +3536,7 @@
     "avg_r": 0.4436,
     "profit_factor": 3.84,
     "max_dd": -230.17,
-    "last_1_year_winrate": 50.0,
+    "last_1_year_winrate": 100.0,
     "last_3_year_winrate": 37.5,
     "symbol": "MINDACORP",
     "link": "stocks/MINDACORP/index.html"
@@ -3773,13 +3773,13 @@
     "link": "stocks/NHPC/index.html"
   },
   {
-    "total_trades": 26,
-    "winrate": 65.38,
-    "avg_r": 0.6898,
-    "profit_factor": 7.04,
+    "total_trades": 27,
+    "winrate": 66.67,
+    "avg_r": 0.7551,
+    "profit_factor": 7.86,
     "max_dd": -104.74,
     "last_1_year_winrate": 100.0,
-    "last_3_year_winrate": 80.0,
+    "last_3_year_winrate": 83.33,
     "symbol": "NH",
     "link": "stocks/NH/index.html"
   },
@@ -4158,24 +4158,24 @@
     "link": "stocks/PNBHOUSING/index.html"
   },
   {
-    "total_trades": 93,
-    "winrate": 70.97,
-    "avg_r": 1.0828,
-    "profit_factor": 9.81,
+    "total_trades": 94,
+    "winrate": 71.28,
+    "avg_r": 1.0873,
+    "profit_factor": 9.95,
     "max_dd": -149.33,
     "last_1_year_winrate": 100.0,
-    "last_3_year_winrate": 76.92,
+    "last_3_year_winrate": 78.57,
     "symbol": "PNB",
     "link": "stocks/PNB/index.html"
   },
   {
-    "total_trades": 15,
-    "winrate": 66.67,
-    "avg_r": 0.7149,
-    "profit_factor": 3.46,
-    "max_dd": -240.28,
-    "last_1_year_winrate": 25.0,
-    "last_3_year_winrate": 60.0,
+    "total_trades": 14,
+    "winrate": 71.43,
+    "avg_r": 0.8228,
+    "profit_factor": 4.24,
+    "max_dd": -194.87,
+    "last_1_year_winrate": 33.33,
+    "last_3_year_winrate": 66.67,
     "symbol": "POLICYBZR",
     "link": "stocks/POLICYBZR/index.html"
   },
@@ -4246,13 +4246,13 @@
     "link": "stocks/PPLPHARMA/index.html"
   },
   {
-    "total_trades": 82,
-    "winrate": 52.44,
-    "avg_r": 0.4782,
-    "profit_factor": 3.37,
+    "total_trades": 81,
+    "winrate": 51.85,
+    "avg_r": 0.481,
+    "profit_factor": 3.35,
     "max_dd": -238.09,
     "last_1_year_winrate": 100.0,
-    "last_3_year_winrate": 60.0,
+    "last_3_year_winrate": 55.56,
     "symbol": "PRAJIND",
     "link": "stocks/PRAJIND/index.html"
   },
@@ -4543,13 +4543,13 @@
     "link": "stocks/SARDAEN/index.html"
   },
   {
-    "total_trades": 39,
-    "winrate": 53.85,
-    "avg_r": 0.6895,
-    "profit_factor": 3.68,
+    "total_trades": 38,
+    "winrate": 55.26,
+    "avg_r": 0.7311,
+    "profit_factor": 4.04,
     "max_dd": -185.49,
-    "last_1_year_winrate": 50.0,
-    "last_3_year_winrate": 62.5,
+    "last_1_year_winrate": 66.67,
+    "last_3_year_winrate": 71.43,
     "symbol": "SAREGAMA",
     "link": "stocks/SAREGAMA/index.html"
   },
@@ -5450,7 +5450,7 @@
     "avg_r": 0.2495,
     "profit_factor": 2.01,
     "max_dd": -451.53,
-    "last_1_year_winrate": 83.33,
+    "last_1_year_winrate": 80.0,
     "last_3_year_winrate": 76.92,
     "symbol": "WIPRO",
     "link": "stocks/WIPRO/index.html"
@@ -5478,13 +5478,13 @@
     "link": "stocks/YESBANK/index.html"
   },
   {
-    "total_trades": 94,
-    "winrate": 67.02,
-    "avg_r": 0.5222,
-    "profit_factor": 4.67,
+    "total_trades": 95,
+    "winrate": 66.32,
+    "avg_r": 0.5127,
+    "profit_factor": 4.54,
     "max_dd": -266.92,
-    "last_1_year_winrate": 50.0,
-    "last_3_year_winrate": 46.67,
+    "last_1_year_winrate": 40.0,
+    "last_3_year_winrate": 43.75,
     "symbol": "ZEEL",
     "link": "stocks/ZEEL/index.html"
   },
